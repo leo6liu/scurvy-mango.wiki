@@ -11,3 +11,4 @@ drop-down menu triggers html request -> backend -> mongodb gets written to accor
 Either add company manually or use a pull-down menu of existing companies (autocomplete would be nice but ambitious)
 If new company -> write it to the companies db
 Present pulldowns as appropriate
+[IO 2022-04-15-13:33]
