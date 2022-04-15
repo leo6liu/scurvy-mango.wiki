@@ -12,3 +12,7 @@ Either add company manually or use a pull-down menu of existing companies (autoc
 If new company -> write it to the companies db
 Present pulldowns as appropriate
 [IO 2022-04-15-13:33]
+
+#Adding images for companies and users
+Start out by using URLs for profile images if there is time at a later date use GridFs.
+[ES 2022-04-15-14:15]
