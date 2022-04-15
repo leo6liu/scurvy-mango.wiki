@@ -13,6 +13,6 @@ If new company -> write it to the companies db
 Present pulldowns as appropriate
 [IO 2022-04-15-13:33]
 
-#Adding images for companies and users
+# Add images to user and comany pages
 Start out by using URLs for profile images if there is time at a later date use GridFs.
 [ES 2022-04-15-14:15]
