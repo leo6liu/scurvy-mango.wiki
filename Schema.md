@@ -5,4 +5,4 @@
 |Collection  |  Mongo Name             |   json param   |
 |------------|-------------------------|----------------|
 |user        |  Name                   |   username     |
-|user        |  number of applications |   numapps      |
+|user        |  Number of Applications |   numapps      |
