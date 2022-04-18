@@ -3,6 +3,6 @@
 ## Body Parameters
 
 |Collection  |  Mongo Name             |   json param   |
-|------------|-------------------------|----------------|
-|user        |  Name                   |   username     |
-|user        |  Number of Applications |   numapps      |
+|------------|-----------------------|----------------|
+|user        |  Name                 |   username     |
+|user        |  NumberOfApplications |   numapps      |
