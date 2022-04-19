@@ -1,3 +1,11 @@
+### File Naming Conventions
+
+GitHub Workflows should be all lowercase with dashes between words: e.g. _deploy-backend.yml_
+
+Pure JavaScript files should be camel cased: e.g. _getUserId.js_, _hello.js_
+
+React component files should be pascal cased: e.g. _NavBar.js_, _PageNotFound.js_
+
 # GitHub Workflows for CI/CD `.github/workflows/`
 
 `deploy-backend.yml` contains the job steps to build and deploy an image of the backend server to GCP Cloud Run.
