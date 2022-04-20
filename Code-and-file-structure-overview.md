@@ -60,6 +60,8 @@ React component files should be pascal cased: e.g. _NavBar.js_, _PageNotFound.js
 
 `src/utils/` contains JS files which implement non-HTTP-request helper functions to be used anywhere in the app (e.g. getting the current SuperTokens' session user ID).
 
+`src/assets/` contains asset files which can be used throughout the app (e.g. mango logo, placeholder images).
+
 **NOTES ON STYLING WITH CSS:** 
 
 * If a page or component requires its own CSS file, place the a css file with the same name as the component in the same directory, then import it into the component (e.g. `src/components/NavBar.js` and `src/components/NavBar.css`). 
